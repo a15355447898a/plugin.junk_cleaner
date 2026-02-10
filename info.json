@@ -1,0 +1,16 @@
+{
+    "author": "sunwenbin",
+    "compatibility": [
+        2
+    ],
+    "description": "Clean junk files and macOS/windows artifacts from library paths",
+    "icon": "https://raw.githubusercontent.com/a15355447898a/plugin.junk_cleaner/main/icon.png",
+    "id": "junk_cleaner",
+    "name": "Junk Cleaner",
+    "priorities": {
+        "on_library_management_file_test": 10,
+        "on_worker_process": 1
+    },
+    "tags": "cleanup,junk,filesystem",
+    "version": "0.0.1"
+}
